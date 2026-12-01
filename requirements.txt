@@ -1,0 +1,6 @@
+streamlit
+google-genai
+SpeechRecognition
+pyttsx3
+python-dotenv
+pytest
